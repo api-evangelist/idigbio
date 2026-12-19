@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Access millions of museum specimens from organizations around the world
+Integrated Digitized Biocollections (iDigBio) provides open access to millions of biodiversity specimen records from museums and research institutions worldwide, enabling researchers, educators, and the public to discover, explore, and analyze digitized natural history data through a searchable web portal and API. The platform aggregates data via the GBIF network, offering rich metadata, images, and occurrence information to support scientific discovery and biodiversity monitoring.
 
-**Areas:** Public APIs · Science · Biodiversity · Museums
+**Areas:** Public APIs · Science · Biodiversity · Museums · API · Search · Data Access · REST · JSON · Elasticsearch · Mapping - Public APIs - Science - Biodiversity - Museums
 
 ## iDigBio on APIs.io
 
@@ -84,11 +84,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 3.6** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 4.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 39.3 |
+| Discoverability | 46.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
@@ -118,6 +118,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
